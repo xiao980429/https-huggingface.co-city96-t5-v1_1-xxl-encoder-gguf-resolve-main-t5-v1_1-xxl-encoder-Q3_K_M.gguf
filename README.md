@@ -1,0 +1,1 @@
+# https-huggingface.co-city96-t5-v1_1-xxl-encoder-gguf-resolve-main-t5-v1_1-xxl-encoder-Q3_K_M.gguf
